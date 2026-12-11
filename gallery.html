@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photos of Pangasinan beaches, islands, landmarks, and local food.">
+    <title>Gallery &mdash; Pangasinan Travel Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="index.html" class="logo" aria-label="Pangasinan Travel Guide home">
+                <img src="imgs/LOGO OF PANGASINAN.webp" alt="Pangasinan Travel Guide Logo">
+                <span>Pangasinan Guide</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="food.html">Food</a>
+                <a href="gallery.html" aria-current="page">Gallery</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+                <h1>Pangasinan photo gallery</h1>
+                <p class="lead">Click any photo to zoom in. Browse islands, beaches, landmarks, and local dishes.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <div class="filter-group" role="group" aria-label="Filter gallery photos by theme" data-filter-group data-target=".gallery-item" data-status="#gallery-status" data-label="photos">
+                        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter-btn" data-filter="coasts" aria-pressed="false">Islands &amp; Beaches</button>
+                        <button type="button" class="filter-btn" data-filter="heritage" aria-pressed="false">Landmarks &amp; Caves</button>
+                        <button type="button" class="filter-btn" data-filter="food" aria-pressed="false">Local Food</button>
+                    </div>
+                    <p class="filter-status" id="gallery-status" aria-live="polite">Showing 9 of 9 photos</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item" data-category="coasts">
+                        <img src="imgs/island scenery phoyo.jpg" alt="Aerial view of Hundred Islands boardwalk, viewing tower, and clear water" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Governor's Island View</strong>
+                            <span>Hundred Islands, Alaminos</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="coasts">
+                        <img src="imgs/coastal island photo.jpg" alt="Aerial view of Patar White Beach along the Bolinao coast" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Patar White Beach</strong>
+                            <span>Bolinao</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="coasts">
+                        <img src="imgs/cabaongan beach death pool photo.jpg" alt="Natural rock pool and waves at Cabongaoan Beach in Burgos, Pangasinan" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Cabongaoan Rock Pool</strong>
+                            <span>Burgos</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="heritage">
+                        <img src="imgs/cape bolinao.jpg" alt="Cape Bolinao Lighthouse at sunset overlooking the sea" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Cape Bolinao Lighthouse</strong>
+                            <span>Bolinao</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="heritage">
+                        <img src="imgs/provincial capitol.jpg" alt="Front view of the Pangasinan Provincial Capitol Building in Lingayen" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Pangasinan Provincial Capitol</strong>
+                            <span>Lingayen</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="heritage">
+                        <img src="imgs/enchanted cave.webp" alt="Clear blue underground pool inside Enchanted Cave in Bolinao" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Enchanted Cave</strong>
+                            <span>Bolinao</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="food">
+                        <img src="imgs/local foods photo.webp" alt="Grilled stuffed Dagupan bangus topped with tomatoes and onions" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Grilled Dagupan Bangus</strong>
+                            <span>Dagupan City</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="food">
+                        <img src="imgs/pigar pigar photo.jpg" alt="Plate of Galvan Street pigar-pigar with cabbage and onions" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Galvan Street Pigar-Pigar</strong>
+                            <span>Dagupan City</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="food">
+                        <img src="imgs/kakanin photo.jpg" alt="Assorted Filipino rice cakes served on a woven tray" loading="lazy">
+                        <figcaption class="gallery-caption">
+                            <strong>Traditional Rice Cakes</strong>
+                            <span>Calasiao &amp; Nearby Towns</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-note">Pangasinan Travel Guide &middot; Check local weather, tide times, and travel updates before your trip.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="food.html">Food</a>
+                <a href="gallery.html">Gallery</a>
+                <a class="footer-top-link" href="#top">Back to top &uarr;</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

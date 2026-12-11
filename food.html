@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Local food and snacks to try in Pangasinan: Dagupan bangus, pigar-pigar, kaleskes, Alaminos longganisa, puto Calasiao, tupig, binungey, patupat, and Lingayen bagoong.">
+    <title>Food &amp; Snacks &mdash; Pangasinan Travel Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="index.html" class="logo" aria-label="Pangasinan Travel Guide home">
+                <img src="imgs/LOGO OF PANGASINAN.webp" alt="Pangasinan Travel Guide Logo">
+                <span>Pangasinan Guide</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="food.html" aria-current="page">Food</a>
+                <a href="gallery.html">Gallery</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> / Food</p>
+                <h1>Pangasinan food &amp; local snacks</h1>
+                <p class="lead">Pangasinan means "place of salt" (from <em>asin</em>). Expect fresh seafood, savory street food, fermented fish paste, and sweet rice cakes.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <div class="filter-group" role="group" aria-label="Filter dishes by category" data-filter-group data-target=".food-card" data-status="#food-status" data-label="dishes">
+                        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter-btn" data-filter="savory" aria-pressed="false">Savory &amp; Street Food</button>
+                        <button type="button" class="filter-btn" data-filter="sweets" aria-pressed="false">Rice Cakes &amp; Sweets</button>
+                        <button type="button" class="filter-btn" data-filter="pantry" aria-pressed="false">Take-Home Pantry</button>
+                    </div>
+                    <p class="filter-status" id="food-status" aria-live="polite">Showing 9 of 9 dishes</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card food-card" data-category="savory">
+                        <img src="imgs/dagupan bangus photo.jpg" alt="Grilled Dagupan bangus milkfish from Pangasinan" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Savory &amp; Street Food</span>
+                                <span class="location-label">Dagupan City</span>
+                            </div>
+                            <h3>Dagupan Bangus (Milkfish)</h3>
+                            <p>Grown in salty coastal fishponds, Dagupan milkfish has a rich belly and clean flavor without a muddy taste.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Grilled with tomatoes and onions, fried boneless, stuffed (<em>relleno</em>), or made into sizzling sisig.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="savory">
+                        <img src="imgs/pigar pigar photo.jpg" alt="Dagupan pigar-pigar fried beef and liver with cabbage and onions" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Savory &amp; Street Food</span>
+                                <span class="location-label">Dagupan City</span>
+                            </div>
+                            <h3>Pigar-Pigar</h3>
+                            <p>Dagupan's favorite street food: thin slices of beef or carabao meat and liver quickly fried with crisp cabbage and onions.</p>
+                            <p class="card-note"><strong>Where to eat it:</strong> Night stalls on Galvan Street in Dagupan, served hot with rice and soy-calamansi chili dip.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="savory">
+                        <img src="imgs/kalasskes photo.jpg" alt="Steaming bowl of Pangasinan kaleskes soup" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Savory &amp; Street Food</span>
+                                <span class="location-label">Dagupan &amp; Nearby Towns</span>
+                            </div>
+                            <h3>Kaleskes</h3>
+                            <p>A hot, savory soup made with tender beef or carabao innards simmered with ginger, onions, and local vinegar.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Sold at roadside soup stalls late at night or early morning, eaten with steamed rice and chili.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="savory">
+                        <img src="imgs/alaminos longanisa photo.jpg" alt="Alaminos longganisa pork sausages separated by toothpicks" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Savory &amp; Street Food</span>
+                                <span class="location-label">Alaminos City</span>
+                            </div>
+                            <h3>Alaminos Longganisa</h3>
+                            <p>Garlicky, tangy, and savory pork sausages—not sweet—easily spotted in markets because each link is separated by a toothpick.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Pan-fried with garlic rice, eggs, and vinegar; sold fresh at the Alaminos public market.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="sweets">
+                        <img src="imgs/puto calasiao photo.jpg" alt="Steamed bite-sized Puto Calasiao rice cakes in assorted flavors" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Rice Cakes &amp; Sweets</span>
+                                <span class="location-label">Calasiao</span>
+                            </div>
+                            <h3>Puto Calasiao</h3>
+                            <p>Soft, bite-sized steamed rice cakes with a mild sweet-tangy taste. Classic white is traditional, alongside cheese, ube, and pandan.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Eaten as a snack, paired with <em>dinuguan</em>, or served with hot chocolate.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="sweets">
+                        <img src="imgs/tupig photo.jpg" alt="Charcoal-grilled tupig rice cakes wrapped in banana leaves" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Rice Cakes &amp; Sweets</span>
+                                <span class="location-label">Roadside Stalls</span>
+                            </div>
+                            <h3>Tupig</h3>
+                            <p>Chewy roadside rice cakes made from sticky rice, coconut strips, and brown sugar, wrapped in banana leaves and grilled over charcoal.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Best eaten warm right off the grill for its smoky aroma.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="sweets">
+                        <img src="imgs/binungey.jpg" alt="Binungey coconut sticky rice cooked inside split bamboo tubes" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Rice Cakes &amp; Sweets</span>
+                                <span class="location-label">Bolinao &amp; Alaminos</span>
+                            </div>
+                            <h3>Binungey</h3>
+                            <p>Sticky rice and coconut milk cooked inside a hollow green bamboo tube over an open fire until firm and fragrant.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Split open the bamboo and eat the rice with brown sugar or ripe mangoes.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="sweets">
+                        <img src="imgs/kakanin photo.jpg" alt="Traditional Filipino rice cake delicacies arranged on a woven tray" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Rice Cakes &amp; Sweets</span>
+                                <span class="location-label">Pozorrubio &amp; Coastal Towns</span>
+                            </div>
+                            <h3>Patupat</h3>
+                            <p>Sticky rice packed inside a small woven palm-leaf pouch and boiled in sugarcane juice for a sweet, caramel flavor.</p>
+                            <p class="card-note"><strong>How it's served:</strong> Unwrapped as an afternoon snack; stays fresh for travel.</p>
+                        </div>
+                    </article>
+
+                    <article class="card food-card" data-category="pantry">
+                        <img src="imgs/BAGOONG lingayen and sea sa,t ohoto-1.webp" alt="Bottled Lingayen bagoong fish paste and Pangasinan sea salt" loading="lazy">
+                        <div class="card-copy">
+                            <div class="card-meta">
+                                <span class="tag">Take-Home Pantry</span>
+                                <span class="location-label">Lingayen &amp; Dasol</span>
+                            </div>
+                            <h3>Bagoong Lingayen &amp; Sea Salt</h3>
+                            <p>Traditional salty fish paste made in Lingayen using local sea salt—a staple seasoning in Pangasinan kitchens.</p>
+                            <p class="card-note"><strong>How it's used:</strong> Mixed into vegetable dishes like <em>pinakbet</em> or served with calamansi as a dip for grilled fish and green mangoes.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-band">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Where to buy</p>
+                    <h2>Easy food stops</h2>
+                    <p>Pick up local dishes and food gifts along your route.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-panel">
+                        <h3>Dagupan &amp; Calasiao</h3>
+                        <p>Buy puto from stalls near Calasiao Church, then head to Dagupan City for boneless bangus and evening pigar-pigar on Galvan Street.</p>
+                    </div>
+                    <div class="info-panel">
+                        <h3>Alaminos &amp; Bolinao</h3>
+                        <p>Get fresh Alaminos longganisa at the Alaminos public market, and look for bamboo-cooked binungey stalls along the road to Bolinao.</p>
+                    </div>
+                    <div class="info-panel">
+                        <h3>Lingayen &amp; Dasol</h3>
+                        <p>Pick up bottled bagoong near the Lingayen market, and buy bags of local sea salt near Dasol's coastal salt beds.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-note">Pangasinan Travel Guide &middot; Check local weather, tide times, and travel updates before your trip.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="food.html">Food</a>
+                <a href="gallery.html">Gallery</a>
+                <a class="footer-top-link" href="#top">Back to top &uarr;</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
